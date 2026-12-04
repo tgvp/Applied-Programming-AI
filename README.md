@@ -253,7 +253,41 @@ Define DataFrame schemas and check data types, missing values, numeric ranges, a
 
 | ✅ Solution | 🌐 Colab |
 | :---: | :---: |
-| [![GitHub Solution](https://img.shields.io/badge/GitHub-Solution-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mds-pr-week-8-solution.ipynb) | [![Colab Solution](https://img.shields.io/badge/Colab-Solution-238636?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mds-pr-week-8-solution.ipynb) |
+| [![GitHub Solution](https://img.shields.io/badge/GitHub-Solution-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-solution.ipynb) | [![Colab Solution](https://img.shields.io/badge/Colab-Solution-238636?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-solution.ipynb) |
+
+### Guided Student Practice — Week 6 Datasets
+
+Choose your Week 6 dataset. Practise planning rules, building schemas with `Check.gt`, `Check.isin`, `Check.in_range` and other checks, interpreting validation reports, and testing deliberate mistakes. Basic data preparation is supplied. Student notebooks have empty answer cells; solutions include worked code, explanations, and outputs.
+
+#### Student Performance
+
+| 🧩 Student | ✅ Solution |
+| :---: | :---: |
+| [![GitHub Student](https://img.shields.io/badge/GitHub-Student-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-student-performance-student.ipynb) | [![GitHub Solution](https://img.shields.io/badge/GitHub-Solution-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-student-performance-solution.ipynb) |
+| [![Colab Student](https://img.shields.io/badge/Colab-Student-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-student-performance-student.ipynb) | [![Colab Solution](https://img.shields.io/badge/Colab-Solution-238636?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-student-performance-solution.ipynb) |
+
+#### Bike Sharing
+
+| 🧩 Student | ✅ Solution |
+| :---: | :---: |
+| [![GitHub Student](https://img.shields.io/badge/GitHub-Student-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-bike-sharing-student.ipynb) | [![GitHub Solution](https://img.shields.io/badge/GitHub-Solution-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-bike-sharing-solution.ipynb) |
+| [![Colab Student](https://img.shields.io/badge/Colab-Student-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-bike-sharing-student.ipynb) | [![Colab Solution](https://img.shields.io/badge/Colab-Solution-238636?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-bike-sharing-solution.ipynb) |
+
+#### Auto MPG
+
+| 🧩 Student | ✅ Solution |
+| :---: | :---: |
+| [![GitHub Student](https://img.shields.io/badge/GitHub-Student-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-auto-mpg-student.ipynb) | [![GitHub Solution](https://img.shields.io/badge/GitHub-Solution-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-auto-mpg-solution.ipynb) |
+| [![Colab Student](https://img.shields.io/badge/Colab-Student-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-auto-mpg-student.ipynb) | [![Colab Solution](https://img.shields.io/badge/Colab-Solution-238636?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-auto-mpg-solution.ipynb) |
+
+#### Palmer Penguins
+
+| 🧩 Student | ✅ Solution |
+| :---: | :---: |
+| [![GitHub Student](https://img.shields.io/badge/GitHub-Student-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-penguins-student.ipynb) | [![GitHub Solution](https://img.shields.io/badge/GitHub-Solution-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-penguins-solution.ipynb) |
+| [![Colab Student](https://img.shields.io/badge/Colab-Student-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-penguins-student.ipynb) | [![Colab Solution](https://img.shields.io/badge/Colab-Solution-238636?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-penguins-solution.ipynb) |
+
+Use the matching messy CSV from Week 6. The notebooks load it from `raw` locally; in Colab, upload the CSV using the Files panel. Each notebook links to its dataset.
 
 ### Extra: Pydantic Basics
 
@@ -261,9 +295,9 @@ A short introduction to record validation: define a schema, inspect errors, vali
 
 | 📘 Extra Notebook | 🌐 Colab |
 | :---: | :---: |
-| [![GitHub Extra](https://img.shields.io/badge/GitHub-Pydantic_Extra-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mds-pr-week-8-pydantic-extra.ipynb) | [![Colab Extra](https://img.shields.io/badge/Colab-Pydantic_Extra-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mds-pr-week-8-pydantic-extra.ipynb) |
+| [![GitHub Extra](https://img.shields.io/badge/GitHub-Pydantic_Extra-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-pydantic-extra.ipynb) | [![Colab Extra](https://img.shields.io/badge/Colab-Pydantic_Extra-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-pydantic-extra.ipynb) |
 
-Both notebooks include small example datasets in the notebook; no external dataset download is required.
+The Pandera solution and Pydantic extra include small example datasets in the notebook; no external dataset download is required for those two notebooks.
 
 ---
 
