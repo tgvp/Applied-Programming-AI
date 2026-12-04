@@ -245,6 +245,28 @@ The teaching dataset contains 1,297 films with at least 20 ratings. See the [dat
 
 ---
 
+## 📆 Week 8
+
+### Data Validation with Pandera
+
+Define DataFrame schemas and check data types, missing values, numeric ranges, and allowed categories. Inspect validation errors and apply custom checks.
+
+| ✅ Solution | 🌐 Colab |
+| :---: | :---: |
+| [![GitHub Solution](https://img.shields.io/badge/GitHub-Solution-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mds-pr-week-8-solution.ipynb) | [![Colab Solution](https://img.shields.io/badge/Colab-Solution-238636?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mds-pr-week-8-solution.ipynb) |
+
+### Optional Extra: Pydantic Basics
+
+A short introduction to record validation: define a schema, inspect errors, validate CSV records and batches, and discuss performance criteria when choosing between Pydantic and DataFrame validation tools.
+
+| 📘 Extra Notebook | 🌐 Colab |
+| :---: | :---: |
+| [![GitHub Extra](https://img.shields.io/badge/GitHub-Pydantic_Extra-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mds-pr-week-8-pydantic-extra.ipynb) | [![Colab Extra](https://img.shields.io/badge/Colab-Pydantic_Extra-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mds-pr-week-8-pydantic-extra.ipynb) |
+
+Both notebooks include small example datasets in the notebook; no external dataset download is required.
+
+---
+
 ## 🛠️ Mini-project 1
 
 ### Service Ticket Data Pipeline
