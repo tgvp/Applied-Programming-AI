@@ -257,35 +257,14 @@ Define DataFrame schemas and check data types, missing values, numeric ranges, a
 
 ### Guided Student Practice — Week 6 Datasets
 
-Choose your Week 6 dataset. Practise planning rules, building schemas with `Check.gt`, `Check.isin`, `Check.in_range` and other checks, interpreting validation reports, and testing deliberate mistakes. Basic data preparation is supplied. Student notebooks have empty answer cells; solutions include worked code, explanations, and outputs.
+Choose your Week 6 dataset. Practise planning rules, building schemas with `Check.gt`, `Check.isin`, `Check.in_range` and other checks, interpreting validation reports, and testing deliberate mistakes. Basic data preparation is supplied; answer cells are left empty.
 
-#### Student Performance
-
-| 🧩 Student | ✅ Solution |
-| :---: | :---: |
-| [![GitHub Student](https://img.shields.io/badge/GitHub-Student-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-student-performance-student.ipynb) | [![GitHub Solution](https://img.shields.io/badge/GitHub-Solution-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-student-performance-solution.ipynb) |
-| [![Colab Student](https://img.shields.io/badge/Colab-Student-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-student-performance-student.ipynb) | [![Colab Solution](https://img.shields.io/badge/Colab-Solution-238636?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-student-performance-solution.ipynb) |
-
-#### Bike Sharing
-
-| 🧩 Student | ✅ Solution |
-| :---: | :---: |
-| [![GitHub Student](https://img.shields.io/badge/GitHub-Student-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-bike-sharing-student.ipynb) | [![GitHub Solution](https://img.shields.io/badge/GitHub-Solution-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-bike-sharing-solution.ipynb) |
-| [![Colab Student](https://img.shields.io/badge/Colab-Student-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-bike-sharing-student.ipynb) | [![Colab Solution](https://img.shields.io/badge/Colab-Solution-238636?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-bike-sharing-solution.ipynb) |
-
-#### Auto MPG
-
-| 🧩 Student | ✅ Solution |
-| :---: | :---: |
-| [![GitHub Student](https://img.shields.io/badge/GitHub-Student-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-auto-mpg-student.ipynb) | [![GitHub Solution](https://img.shields.io/badge/GitHub-Solution-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-auto-mpg-solution.ipynb) |
-| [![Colab Student](https://img.shields.io/badge/Colab-Student-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-auto-mpg-student.ipynb) | [![Colab Solution](https://img.shields.io/badge/Colab-Solution-238636?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-auto-mpg-solution.ipynb) |
-
-#### Palmer Penguins
-
-| 🧩 Student | ✅ Solution |
-| :---: | :---: |
-| [![GitHub Student](https://img.shields.io/badge/GitHub-Student-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-penguins-student.ipynb) | [![GitHub Solution](https://img.shields.io/badge/GitHub-Solution-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-penguins-solution.ipynb) |
-| [![Colab Student](https://img.shields.io/badge/Colab-Student-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-penguins-student.ipynb) | [![Colab Solution](https://img.shields.io/badge/Colab-Solution-238636?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-penguins-solution.ipynb) |
+| Dataset | 🧩 Student | 🌐 Colab |
+| :--- | :---: | :---: |
+| Student Performance | [![GitHub Student](https://img.shields.io/badge/GitHub-Student-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-student-performance-student.ipynb) | [![Colab Student](https://img.shields.io/badge/Colab-Student-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-student-performance-student.ipynb) |
+| Bike Sharing | [![GitHub Student](https://img.shields.io/badge/GitHub-Student-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-bike-sharing-student.ipynb) | [![Colab Student](https://img.shields.io/badge/Colab-Student-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-bike-sharing-student.ipynb) |
+| Auto MPG | [![GitHub Student](https://img.shields.io/badge/GitHub-Student-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-auto-mpg-student.ipynb) | [![Colab Student](https://img.shields.io/badge/Colab-Student-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-auto-mpg-student.ipynb) |
+| Palmer Penguins | [![GitHub Student](https://img.shields.io/badge/GitHub-Student-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-penguins-student.ipynb) | [![Colab Student](https://img.shields.io/badge/Colab-Student-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/tgvp/Applied-Programming-AI/blob/main/Week-8/mia-pr-week-8-penguins-student.ipynb) |
 
 Use the matching messy CSV from Week 6. The notebooks load it from `raw` locally; in Colab, upload the CSV using the Files panel. Each notebook links to its dataset.
 
