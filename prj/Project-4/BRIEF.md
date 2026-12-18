@@ -29,7 +29,8 @@ Justify exclusions. Keep IDs for tracing errors. Exclude identifiers, exported i
 1. Load the unchanged CSV from a documented relative path. Inspect headers, types, missing markers, category counts, units, unusual ranges and repeated records. Show examples and counts before and after the relevant treatments.
 2. Ignore the exported index when checking exact copies. Keep one copy of each identical record. Investigate remaining conflicting IDs and exclude all versions when the source gives no way to resolve them. Different IDs can have similar measurements. Count each removed row once and reconcile the initial and remaining totals.
 3. Apply fixed rules for whitespace, known labels, units and invalid values. Mark unusable predictor values as missing for the pipeline. Exclude and count rows with missing or invalid targets. Never impute a target. Explain any further decisions.
-4. Reserve the test set **before exploring relationships or choosing predictors**. Use training observations for the exploratory question. Show descriptive statistics and a labelled histogram, boxplot and scatter plot with units where available. Examine a distribution, compare groups and investigate a relationship. Interpret each figure, report relevant group sizes and explain what the evidence cannot establish.
+4. Investigate inconsistent categorical labels. Show frequencies before and after normalization, justify any abbreviations you merge and explain how you treat missing or unrecognized values. Distinguish the categories used as predictors from the outcome.
+5. Reserve the test set **before exploring relationships or choosing predictors**. Use training observations for the exploratory question. Show descriptive statistics and a labelled histogram, boxplot and scatter plot with units where available. Examine a distribution, compare groups and investigate a relationship. Interpret each figure, report relevant group sizes and explain what the evidence cannot establish.
 
 ### Optional but strongly recommended — data validation
 
@@ -59,6 +60,10 @@ Explain why the search space is appropriate for the available data. Distinguish 
 Choose **one model from those studied in the course so far**. Justify your choice using the prediction task and the characteristics you observed in the training data.
 
 Evaluate a simple baseline and a complete scikit-learn pipeline containing your chosen model under comparable conditions. Use cross-validation and GridSearchCV to select the configuration. Demonstrate how the pipeline prevents leakage from learned preprocessing.
+
+Include a categorical predictor in your experiment and justify its encoding. Consider whether the categories have a meaningful order, how the estimator interprets numeric codes and how unseen labels will be handled. Explain any overlap with other predictors. A class label used as the outcome must stay out of the inputs, including any encoded copy.
+
+Distinguish fixed formatting rules from decisions learned from observations. Fit all learned transformations, including imputation, scaling, category vocabularies and feature selection, within the training portion of each fold. Show how you checked for leakage across partitions and explain when each predictor would be available.
 
 Present the validation results in a **Markdown comparison table** and a labelled plot. Include the baseline, the configurations evaluated, their mean scores and the variation across folds. Explain whether the differences are meaningful given that variation. Record your choice and its justification before examining the held-out results.
 

@@ -322,7 +322,7 @@ Choose one new dataset and complete an individual classification or regression e
 
 Submit one executed notebook in **your own GitHub repository**, invite **[@tgvp](https://github.com/tgvp)** as a collaborator and submit the repository URL by the deadline. See the [submission instructions](prj/Project-4/BRIEF.md#submission).
 
-A reusable data validation step is optional and strongly recommended. Be ready to justify your experimental choices during the oral defence.
+**Updated CSVs (18 December 2026)** — Download the current version before starting. Include categorical normalization and encoding in your experiment and explain how you prevent data leakage. A reusable data validation step is optional and strongly recommended. Be ready to justify your experimental choices during the oral defence.
 
 ---
 

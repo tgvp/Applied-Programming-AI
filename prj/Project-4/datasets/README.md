@@ -30,4 +30,6 @@ Associated paper — Street, Wolberg and Mangasarian, [Nuclear feature extractio
 
 The four original datasets are available under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). The course versions contain deliberate data-quality issues, renamed fields, artificial identifiers and shuffled rows. The wine files were combined and repeated profiles within each type were reduced to one observation. The housing dates were converted to calendar months. Wisconsin retains only the mean measurements. The original authors did not introduce the teaching edits.
 
+**Course edition updated 18 December 2026.** Use the current CSV if you downloaded an earlier copy. The files include deliberately inconsistent categorical labels and abbreviations. Wine retains the type from the source files. The other three files include a teaching category derived from an input measurement using fixed cutoffs, independent of the outcome and the distribution of the samples. These bands are classroom conventions. Inspect their relationship with the original measurements before choosing inputs.
+
 Cite both the original dataset and the paper in your notebook. Distinguish documented facts from assumptions about the modified file.
