@@ -301,8 +301,33 @@ For Colab, upload `service_tickets.csv` before running the notebook.
 
 ---
 
+## 🛠️ Mini-project 4 — Final Project
+
+### From messy data to prediction
+
+Choose one new dataset and complete an individual classification or regression experiment. Select a model studied in the course and justify your choice. Explain your cleaning decisions, compare the model with a baseline, analyse prediction errors and reproduce a prediction with the saved pipeline.
+
+| 📋 Brief | 📂 Datasets and papers |
+| :---: | :---: |
+| [![Final project brief](https://img.shields.io/badge/Project_4-Brief-0078D4?style=for-the-badge)](prj/Project-4/BRIEF.md) | [![Datasets and papers](https://img.shields.io/badge/Project_4-Datasets_and_Papers-217346?style=for-the-badge)](prj/Project-4/datasets/README.md) |
+
+**Individual assignment · 7.5/20 (37.5%) · Due 8 January 2027**
+
+| Dataset | Teaching CSV | Scientific paper |
+| --- | :---: | :---: |
+| Wine Quality | [Download CSV](https://raw.githubusercontent.com/tgvp/Applied-Programming-AI/main/prj/Project-4/datasets/messy_wine.csv) | [Read paper](https://doi.org/10.1016/j.dss.2009.05.016) |
+| Real Estate Valuation | [Download CSV](https://raw.githubusercontent.com/tgvp/Applied-Programming-AI/main/prj/Project-4/datasets/messy_housing.csv) | [Read paper](https://doi.org/10.1016/j.asoc.2018.01.029) |
+| Raisin | [Download CSV](https://raw.githubusercontent.com/tgvp/Applied-Programming-AI/main/prj/Project-4/datasets/messy_raisin.csv) | [Read paper](https://doi.org/10.30855/gmbd.2020.03.03) |
+| Breast Cancer Wisconsin Diagnostic | [Download CSV](https://raw.githubusercontent.com/tgvp/Applied-Programming-AI/main/prj/Project-4/datasets/messy_wisconsin.csv) | [Read paper](https://doi.org/10.1117/12.148698) |
+
+Submit one executed notebook in **your own GitHub repository**, invite **[@tgvp](https://github.com/tgvp)** as a collaborator and submit the repository URL by the deadline. See the [submission instructions](prj/Project-4/BRIEF.md#submission).
+
+A reusable data validation step is optional and strongly recommended. Be ready to justify your experimental choices during the oral defence.
+
+---
+
 ### 📂 Datasets
 
-Course datasets are available in the [`raw`](raw/) directory. Mini-project 1 includes its own synthetic dataset in [`prj/Project-1`](prj/Project-1/).
+Course datasets are available in the [`raw`](raw/) directory. See also the [Mini-project 1 files](prj/Project-1/) and [final project datasets](prj/Project-4/datasets/).
 
 [![Download Titanic CSV](https://img.shields.io/badge/Download-Titanic_CSV-217346?style=for-the-badge&logoColor=white)](https://raw.githubusercontent.com/tgvp/Programming-AI/main/raw/titanic.csv)
