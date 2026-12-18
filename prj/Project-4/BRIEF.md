@@ -4,7 +4,7 @@
 
 **Release** 18 December 2026 · **Submission deadline** 8 January 2027
 
-Submit one individually authored Jupyter notebook through your own GitHub repository. Invite the lecturer, [@tgvp](https://github.com/tgvp), as a collaborator. See the [submission instructions](#submission) below.
+Submit one individually authored Jupyter notebook through **your own private GitHub repository**. Invite the lecturer, [@tgvp](https://github.com/tgvp), as a collaborator. See the [submission instructions](#submission) below.
 
 ## From a messy CSV to a prediction
 
@@ -88,11 +88,16 @@ Demonstrate that another person can save, reload and use your fitted pipeline on
 
 ## Submission
 
-1. Create a repository under **your own GitHub account** for this individual project. A private repository is recommended so your work and student number remain visible only to people you invite.
-2. Commit and push **one completed notebook** named `project_4_<dataset>.ipynb`. Include your name and student number, the dataset filename, source and paper, run instructions, package versions, random seeds, code, figures, outputs and written interpretations. Link to the supplied teaching CSV and explain where to place it when running from a fresh clone.
-3. Restart the kernel, run all cells in order and save the outputs. Check that the latest version is visible on GitHub. The notebook and supplied CSV should suffice to reproduce the experiment.
-4. Invite **[@tgvp](https://github.com/tgvp)** as a **repository collaborator**. Check that the invitation is pending or accepted. Sharing the URL alone does not grant collaborator access.
-5. Submit the repository URL through the channel announced by the lecturer by **8 January 2027**. Keep the repository accessible throughout assessment and the oral defence.
+**Submit directly on GitHub by 8 January 2027.** No Moodle upload or separate submission of the repository link is required.
+
+1. Create a **private repository** under your own GitHub account. If you already created a repository for this project, check that its visibility is set to **Private**.
+2. Prepare **one completed notebook** named `project_4_<dataset>.ipynb`. Include your name and student number, the dataset filename, source and paper, run instructions, package versions, random seeds, code, figures, outputs and written interpretations. Link to the supplied teaching CSV and explain where to place it when running from a fresh clone.
+3. Restart the kernel, run all cells in order and save the outputs. Commit and push the final notebook. Verify on GitHub that the latest version is visible in the repository.
+4. Invite **[@tgvp](https://github.com/tgvp)** as a **repository collaborator**. The invitation gives the lecturer the link to your private repository.
+
+By the deadline, the final notebook must be on GitHub and the invitation must be **pending or accepted**. You do not need to wait for the lecturer to accept. Keep the repository private and maintain the lecturer's access throughout assessment and the oral defence.
+
+> **If the GitHub invitation expires**, resend the collaborator invitation to [@tgvp](https://github.com/tgvp) and notify the lecturer using your institutional email account.
 
 No separate report, model file, web application or deep learning implementation is required.
 

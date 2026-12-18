@@ -320,7 +320,9 @@ Choose one new dataset and complete an individual classification or regression e
 | Raisin | [![Download CSV](https://img.shields.io/badge/Download-CSV-217346?style=for-the-badge)](https://raw.githubusercontent.com/tgvp/Applied-Programming-AI/main/prj/Project-4/datasets/messy_raisin.csv) | [![Read paper](https://img.shields.io/badge/Read-Paper-0078D4?style=for-the-badge)](https://doi.org/10.30855/gmbd.2020.03.03) |
 | Breast Cancer Wisconsin Diagnostic | [![Download CSV](https://img.shields.io/badge/Download-CSV-217346?style=for-the-badge)](https://raw.githubusercontent.com/tgvp/Applied-Programming-AI/main/prj/Project-4/datasets/messy_wisconsin.csv) | [![Read paper](https://img.shields.io/badge/Read-Paper-0078D4?style=for-the-badge)](https://doi.org/10.1117/12.148698) |
 
-Submit one executed notebook in **your own GitHub repository**, invite **[@tgvp](https://github.com/tgvp)** as a collaborator and submit the repository URL by the deadline. See the [submission instructions](prj/Project-4/BRIEF.md#submission).
+Submit directly on GitHub. Push your executed notebook to **your own private repository** and invite **[@tgvp](https://github.com/tgvp)** as a collaborator by the deadline. No Moodle upload or separate link submission is required. See the [submission instructions](prj/Project-4/BRIEF.md#submission).
+
+If the GitHub invitation expires, resend the collaborator invitation to [@tgvp](https://github.com/tgvp) and notify the lecturer using your institutional email account.
 
 **Updated CSVs (18 December 2026)** — Download the current version before starting. Include categorical normalization and encoding in your experiment and explain how you prevent data leakage. A reusable data validation step is optional and strongly recommended. Be ready to justify your experimental choices during the oral defence.
 
