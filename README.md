@@ -315,10 +315,10 @@ Choose one new dataset and complete an individual classification or regression e
 
 | Dataset | Teaching CSV | Scientific paper |
 | --- | :---: | :---: |
-| Wine Quality | [Download CSV](https://raw.githubusercontent.com/tgvp/Applied-Programming-AI/main/prj/Project-4/datasets/messy_wine.csv) | [Read paper](https://doi.org/10.1016/j.dss.2009.05.016) |
-| Real Estate Valuation | [Download CSV](https://raw.githubusercontent.com/tgvp/Applied-Programming-AI/main/prj/Project-4/datasets/messy_housing.csv) | [Read paper](https://doi.org/10.1016/j.asoc.2018.01.029) |
-| Raisin | [Download CSV](https://raw.githubusercontent.com/tgvp/Applied-Programming-AI/main/prj/Project-4/datasets/messy_raisin.csv) | [Read paper](https://doi.org/10.30855/gmbd.2020.03.03) |
-| Breast Cancer Wisconsin Diagnostic | [Download CSV](https://raw.githubusercontent.com/tgvp/Applied-Programming-AI/main/prj/Project-4/datasets/messy_wisconsin.csv) | [Read paper](https://doi.org/10.1117/12.148698) |
+| Wine Quality | [![Download CSV](https://img.shields.io/badge/Download-CSV-217346?style=for-the-badge)](https://raw.githubusercontent.com/tgvp/Applied-Programming-AI/main/prj/Project-4/datasets/messy_wine.csv) | [![Read paper](https://img.shields.io/badge/Read-Paper-0078D4?style=for-the-badge)](https://doi.org/10.1016/j.dss.2009.05.016) |
+| Real Estate Valuation | [![Download CSV](https://img.shields.io/badge/Download-CSV-217346?style=for-the-badge)](https://raw.githubusercontent.com/tgvp/Applied-Programming-AI/main/prj/Project-4/datasets/messy_housing.csv) | [![Read paper](https://img.shields.io/badge/Read-Paper-0078D4?style=for-the-badge)](https://doi.org/10.1016/j.asoc.2018.01.029) |
+| Raisin | [![Download CSV](https://img.shields.io/badge/Download-CSV-217346?style=for-the-badge)](https://raw.githubusercontent.com/tgvp/Applied-Programming-AI/main/prj/Project-4/datasets/messy_raisin.csv) | [![Read paper](https://img.shields.io/badge/Read-Paper-0078D4?style=for-the-badge)](https://doi.org/10.30855/gmbd.2020.03.03) |
+| Breast Cancer Wisconsin Diagnostic | [![Download CSV](https://img.shields.io/badge/Download-CSV-217346?style=for-the-badge)](https://raw.githubusercontent.com/tgvp/Applied-Programming-AI/main/prj/Project-4/datasets/messy_wisconsin.csv) | [![Read paper](https://img.shields.io/badge/Read-Paper-0078D4?style=for-the-badge)](https://doi.org/10.1117/12.148698) |
 
 Submit one executed notebook in **your own GitHub repository**, invite **[@tgvp](https://github.com/tgvp)** as a collaborator and submit the repository URL by the deadline. See the [submission instructions](prj/Project-4/BRIEF.md#submission).
 
