@@ -35,11 +35,11 @@ The final grade is expressed on the Portuguese 0–20 scale. There are two quizz
 | Participation | 1.0 | 5% | Continuous |
 | Quiz 1 | 1.0 | 5% | Completed |
 | Quiz 2 | 1.0 | 5% | Completed |
-| Final theoretical test | 5.0 | 25% | 18 Dec 2026 |
+| Final theoretical test | 5.0 | 25% | 18 Dec 2026 - Completed|
 | Mini-project 1 | 1.0 | 5% | Completed |
 | Mini-project 2 | 1.5 | 7.5% | Completed |
-| Mini-project 3 — Model Selection and Evaluation | 2.0 | 10% | Released 27 Nov 2026 · Due 11 Dec 2026 |
-| Mini-project 4 — Final Project | 7.5 | 37.5% | Release scheduled for 18 Dec 2026 · Due 8 Jan 2027 |
+| Mini-project 3 — Model Selection and Evaluation | 2.0 | 10% | Released 27 Nov 2026 · Due 11 Dec 2026 - Completed|
+| Mini-project 4 — Final Project | 7.5 | 37.5% | Released 18 Dec 2026 · Due 8 Jan 2027 |
 | **Total** | **20.0** | **100%** | |
 
 ### Assessment progression
